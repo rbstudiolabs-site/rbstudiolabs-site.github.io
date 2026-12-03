@@ -4,7 +4,7 @@ google.com, pub-5481133480358907, DIRECT, f08c47fec0942fa0
 # Unity LevelPlay / ironSource
 ironsrc.com, 706865, DIRECT
 # Meta Audience Network
-facebook.com, 1274710653218647, RESELLER, c3e20eee3f780d68
+facebook.com, 1274710653218647, DIRECT, c3e20eee3f780d68
 # Unity Ads + authorized resellers
 adwmg.com, 159512, RESELLER, c9688a22012618e7
 appads.in, 106246, RESELLER
